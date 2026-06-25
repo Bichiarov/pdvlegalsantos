@@ -9,3 +9,9 @@ Direção aplicada:
 - Hero com o conceito “Seu negócio em movimento”.
 - Layout mais institucional, comercial e alinhado à comunicação oficial do PDV Legal.
 - Seções: benefícios, revenda, soluções, segmentos, demonstração, dúvidas e CTA final.
+
+Modelo v38:
+- Hero principal convertido em carrossel automático de imagens.
+- Adicionados controles laterais e indicadores inferiores.
+- Vídeo de demonstração configurado para autoplay, mute, playsinline e loop.
+- Observação: navegadores modernos só permitem autoplay confiável quando o vídeo está mudo.
