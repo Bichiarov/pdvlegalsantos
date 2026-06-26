@@ -143,3 +143,8 @@ img{display:block;max-width:100%}
   .carousel-track{aspect-ratio:4 / 3}
   .carousel-control{width:36px;height:36px;font-size:28px}
 }
+
+
+.benefits-grid article > span{display:none;}
+.benefits-grid article h3{margin-top:0;}
+.whatsapp svg{display:block;}
