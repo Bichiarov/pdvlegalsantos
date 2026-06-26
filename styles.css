@@ -148,3 +148,12 @@ img{display:block;max-width:100%}
 .benefits-grid article > span{display:none;}
 .benefits-grid article h3{margin-top:0;}
 .whatsapp svg{display:block;}
+
+
+.brand{display:inline-flex;align-items:center}
+.brand-logo{display:block;height:auto;width:156px;max-width:100%;}
+.brand-logo-footer{width:140px;}
+@media (max-width: 768px){
+  .brand-logo{width:136px;}
+  .brand-logo-footer{width:128px;}
+}
